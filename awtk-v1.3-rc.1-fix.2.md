@@ -1,4 +1,3 @@
-#                              awtk-v1.3+rc.1+fix.2 
 ## 索引
 
 - [AWTK SDK](#AWTK SDK)
