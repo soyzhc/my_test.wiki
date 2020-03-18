@@ -1,9 +1,9 @@
 ## 索引
 
-- [整合发布包](#整合发布包)
+- [SDK整合包](#SDK整合包)
 - [其他工程模板](#其他工程模板)
 
-## 整合发布包
+## SDK整合包
 
 在安装AWTK Designer的时候，awtk、awtk-examples、awtk-linux-fb和awtk-aworks-rt1052会在安装目录自动生成。
 
