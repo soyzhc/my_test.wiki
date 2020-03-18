@@ -1,9 +1,9 @@
 ## 索引
 
-- [AWTK SDK](#AWTK SDK)
-- [工程模板](#工程模板)
+- [整合发布包](#整合发布包)
+- [其他工程模板](#其他工程模板)
 
-## AWTK SDK
+## 整合发布包
 
 在安装AWTK Designer的时候，awtk、awtk-examples、awtk-linux-fb和awtk-aworks-rt1052会在安装目录自动生成。
 
@@ -35,7 +35,7 @@
 | 主仓库   | git clone https://github.com/zlgopen/awtk-aworks-rt1052.git && cd awtk-aworks-rt1052<br/>git checkout d4eddf5 | [点击下载](https://github.com/zlgopen/awtk-aworks-rt1052/tree/d4eddf5) |
 | 镜像仓库 | git clone https://gitee.com/zlgopen/awtk-aworks-rt1052.git && cd awtk-aworks-rt1052<br/>git checkout d4eddf5 | [点击下载](https://gitee.com/zlgopen/awtk-aworks-rt1052/tree/d4eddf5)  |
 
-## 工程模板
+## 其他工程模板
 
 下面的工程模板，可以通过GitHub或者Gitee方式下载，在终端输入表格中的“下载命令”进行下载。
 
